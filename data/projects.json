@@ -1,0 +1,125 @@
+{
+  "updatedAt": "2026-12-20T14:52:00+07:00",
+  "owner": "ทศพล อุกฤษ",
+  "projects": [
+    {
+      "id": "p1",
+      "icon": "📄",
+      "title": "LINE PDF Bot (ค้นหาคำตอบจาก PDF แบบ Local)",
+      "category": "Automation & Bots",
+      "status": "กำลังพัฒนา",
+      "year": "2026",
+      "tags": [
+        "LINE Messaging API",
+        "Python",
+        "Local PDF",
+        "Oracle Cloud Free"
+      ],
+      "desc": "บอท LINE สำหรับค้นหาและดึงคำตอบจากไฟล์เอกสาร PDF โดยประมวลผลข้อความแบบ Local ไม่พึ่งพา AI API แบบเสียเงิน เพื่อควบคุมต้นทุนและรันออนไลน์ 24/7 บนเซิร์ฟเวอร์ฟรี",
+      "highlight": "จุดเด่น: ไม่เสียค่า Token AI API และออกแบบให้รองรับการโฮสต์บน Free-Tier Cloud"
+    },
+    {
+      "id": "p2",
+      "icon": "🤖",
+      "title": "Local-First AI Agents & Full-Stack Automation",
+      "category": "AI & Agents",
+      "status": "ใช้งานจริง",
+      "year": "2026",
+      "tags": [
+        "Ollama",
+        "LM Studio",
+        "OpenClaw",
+        "Hermes Agent",
+        "n8n",
+        "Next.js",
+        "Supabase"
+      ],
+      "desc": "ระบบรันโมเดลภาษาในเครื่อง (Qwen 2.5/3.5, Gemma 4, Nemotron-3-Nano) ควบคู่กับ AI Agent บน Windows/WSL2 และเชื่อมต่อเวิร์กโฟลว์อัตโนมัติผ่าน n8n, Google Apps Script และ LINE LIFF",
+      "highlight": "จุดเด่น: ผสานพลัง Local LLM เข้ากับ Free-Tier Fallback (OpenRouter, Groq) ได้อย่างยืดหยุ่น"
+    },
+    {
+      "id": "p3",
+      "icon": "⏰",
+      "title": "iPhone Morning Briefing Shortcut (Cherri)",
+      "category": "Automation & Bots",
+      "status": "กำลังพัฒนา",
+      "year": "2026",
+      "tags": [
+        "Apple Shortcuts",
+        "Cherri",
+        "Antigravity",
+        "Google Calendar",
+        "Google Tasks"
+      ],
+      "desc": "ระบบสรุปภารกิจยามเช้าอัตโนมัติบน iPhone ทั้งนาฬิกาปลุก คำทักทาย สภาพอากาศ สภาพการจราจร และดึงรายการงานพร้อมกันจาก Apple Reminders, Apple Calendar, Google Tasks และ Google Calendar",
+      "highlight": "จุดเด่น: เขียนและทดสอบสคริปต์ Cherri จากฝั่ง Windows ก่อนนำขึ้น iPhone"
+    },
+    {
+      "id": "p4",
+      "icon": "🎬",
+      "title": "AI Video & 9:16 Short Film Production Pipeline",
+      "category": "AI Video & Content",
+      "status": "ผลิตงานต่อเนื่อง",
+      "year": "2026",
+      "tags": [
+        "Google Flow",
+        "ComfyUI (Flux)",
+        "CapCut",
+        "Premiere Pro",
+        "FFmpeg",
+        "Prompt Skills"
+      ],
+      "desc": "เวิร์กโฟลว์ผลิตหนังสั้นแนวตั้ง 9:16 และสื่อสารคดีด้วย AI ผสานระบบ Prompt Skills เฉพาะทาง (เช่น Tiny Creature Series, Food Factory Macro, คอนเทนต์ประชาสัมพันธ์หน่วย) พร้อมทดลองแอนิเมชันจาก Keyframe",
+      "highlight": "จุดเด่น: คุมความต่อเนื่องของตัวละครและฉากได้แม่นยำด้วยระบบ Prompt Lock"
+    },
+    {
+      "id": "p5",
+      "icon": "📺",
+      "title": "YouTube Automation & 24/7 Live Multistreaming",
+      "category": "AI Video & Content",
+      "status": "วิจัย & ทดลอง",
+      "year": "2026",
+      "tags": [
+        "FFmpeg",
+        "Linux VPS",
+        "CLI Uploader",
+        "OpenArt MCP",
+        "Multistream"
+      ],
+      "desc": "ระบบอัปโหลดวิดีโอ YouTube อัตโนมัติผ่าน CLI, เวิร์กโฟลว์สร้าง YouTube Shorts ด้วย AI และการตั้งค่าระบบสตรีมสดนับถอยหลัง 24/7 (ทั้ง 16:9 และ 9:16) ไปยัง YouTube, Facebook และ TikTok",
+      "highlight": "จุดเด่น: รันสตรีมสดต่อเนื่องผ่าน Linux VPS และ FFmpeg โดยไม่ต้องเปิดคอมที่บ้าน"
+    },
+    {
+      "id": "p6",
+      "icon": "📱",
+      "title": "Legacy iPad mini Jailbreak & Revival Lab",
+      "category": "Hardware & Tinkering",
+      "status": "ทดลองปรับแต่ง",
+      "year": "2026",
+      "tags": [
+        "iOS Jailbreak",
+        "Filza",
+        "AppSync Unified",
+        "Veteris",
+        "TubeRepair"
+      ],
+      "desc": "โปรเจกต์ชุบชีวิต iPad mini รุ่นเก่าให้กลับมาใช้งานได้จริงอีกครั้ง ด้วยการ Jailbreak และปรับแต่งทวีกรุ่นคลาสสิกเพื่อติดตั้งแอปพื้นฐานและดู YouTube บน iOS เวอร์ชันเก่า",
+      "highlight": "จุดเด่น: นำอุปกรณ์รุ่นเก่ามาใช้ให้เกิดประโยชน์สูงสุดแทนการทิ้งไว้เฉยๆ"
+    },
+    {
+      "id": "p7",
+      "icon": "📧",
+      "title": "Weekly Gmail Auto-Cleanup & Digest",
+      "category": "Automation & Bots",
+      "status": "ใช้งานประจำ",
+      "year": "2026",
+      "tags": [
+        "Gmail",
+        "Subscription Cleanup",
+        "Gemini Workflow"
+      ],
+      "desc": "เวิร์กโฟลว์จัดการอีเมลโฆษณาและจดหมายข่าวที่ไม่จำเป็นประจำสัปดาห์ พร้อมสรุปรายงานการยกเลิกสมาชิกอัตโนมัติให้กล่องข้อความสะอาดอยู่เสมอ",
+      "highlight": "จุดเด่น: ลดเวลาจัดระเบียบอีเมลด้วยมือและไม่พลาดข้อความสำคัญ"
+    }
+  ]
+}
